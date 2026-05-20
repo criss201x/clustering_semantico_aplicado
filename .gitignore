@@ -7,7 +7,7 @@ __pycache__/
 .ipynb_checkpoints/
 anaconda_projects/
 *.csv
-
+*.xlsx
 # C extensions
 *.so
 
